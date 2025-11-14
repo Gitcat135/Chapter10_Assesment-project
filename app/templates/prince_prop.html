@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+ <p>Welcome {{ current_user.username }}. This are your car options </p>
+<div class="row" style="margin-bottom: 50px;">
+    <div class="col-md-6" style="margin-right: 0px;">
+        <img src="{{url_for('static', filename='Images/car1.jpg')}}" style="height: 350px; width: 470px;"/>
+    </div>
+
+    <div class="col-md-6">
+        <img src="{{url_for('static', filename='Images/bugatti-centodieci.jpg')}}" style="height: 350px; width: 470px;"/>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <img src="{{url_for('static', filename='Images/splashpage.jpg')}}" style="height: 350px; width: 470px;"/>
+    </div>
+
+    <div class="col-md-6">
+        <img src="{{url_for('static', filename='Images/download.jpg')}}" style="height: 350px; width: 470px;"/>
+    </div>
+</div>
+{% endblock %}
